@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <title>Undera - Poyecto Independiente</title>
+</head>
+
+<body> 
+  <header>
+    <h1>UNDER<em><span>A</em></span></h1> 
+      <nav>   
+        <ul>
+          <li> <a href="#Que es UNDERA">| ✦ ¿Qué es UNDERA? |</a> </li>
+          <li> <a href="#MANIFIESTA">| ✦ MANIFIESTA |</a> </li>
+          <li> <a href="#SUMÁ">| ✦ SUMÁ |</a> </li>
+          <li> <a href="#ARTISTAS">| ✦ ARTISTAS |</a> </li>  
+        </ul> 
+      </nav>
+    </header>
+<hr>
+
+<main>
+
+<section id="Que es UNDERA">
+    <p>lo que quiero en esta seccion es que se divida en dos: bienvenidxs UNDERA / Botón de "conocé a las artistas" que sea un ancla a un grid </p>
+  <h3>Bienvenidxs</h3>
+    <h1>UNDER<em><span>A</em></span></h1>
+
+      <p>Este es un <strong>proyecto independiente de música local</strong> con la mira puesta en la voz femenina y de las diversidades. Conocé artistas y bandas, escuchalxs y revisá la agenda para verlxs en vivo. Recorré la página para saber más</p>
+        
+    <img class=imagen src="Imagenes/color/Recurso 1img-artista-undera-color.jpg" alt="rock">
+    <img class=imagen src="Imagenes/color/Recurso 2img-artista-undera-color.jpg" alt="solista">
+    <img class=imagen src="Imagenes/color/Recurso 3img-artista-undera-color.jpg" alt="pianista">
+
+  </section>
+
+<hr> 
+
+<section id="MANIFIESTA">
+    <p>esta seccion tambien quiero separarla en 2: Un lado grande la Seccion MANIFIESTO y al costado un párrafo y una cita </p>
+    <h2> MANIFIEST<em><span>A</em></span> </h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum, eligendi alias corporis quaerat atque est vel ab temporibus, esse, aperiam ipsum. </p>
+    <blockquote> <em>Distinctio doloribus esse repudiandae debitis explicabo magni unde delectus </em></blockquote>
+</section>
+
+<hr>
+
+<section id="AGENDA"> 
+  <p>Aca quiero poner un grid que tenga 6 cuadros visibles</p> <br>
+  <h1>AGEND<strong><em><span>A</em></span></strong></h1>
+  <p>pero primero quiero poner una descripcion. Algo así como <br>
+"Artistas de la <strong><em>A</em></strong> a la <strong><em>Z</em></strong>"</p>
+  <p>cada cuadro tiene NOMBRE género y enlace a su "entrada" propia con más información. Se ven 6 cuadros y el último tiene un botón de "Ver mas" y otro botón de "quiero sumarme" con un  ancla al formulario del final </p>
+</section>
+
+<hr>
+
+<section id="SUMÁ"> 
+  <h2> SUM<em><span>Á</em></span> </h2>
+
+    <form action="#" method="get">
+        <div>
+          <label for="tunombre"> Tu Nombre: </label>
+          <input type="text" name="tunombre" />
+        </div>
+
+        <div>
+          <label for="name">Tu Proyecto: </label>
+          <input type="text" name="Tu Proyecto" />
+        </div>
+
+        <div>
+          <label for="localidad">Localidad: </label>
+          <input type="text" name="Localidad" />
+        </div>
+
+        <div>
+          <label for="email"> Correo electrónico: </label>
+          <input type="email" name="email" />
+        </div>
+
+        <div>
+          <label for="edad"> Edad: </label>
+          <input type="number" />
+        </div>
+
+        <div>
+          <label for="fecha-nacimiento"> Fecha nacimiento </label>
+          <input type="date" />
+        </div>
+
+        <p>Género:</p>
+        <!-- En radio el name debe ser igual en todas las opciones, solo permite una opcion elegida -->
+        <input type="radio" id="g-masc" name="genero" value="m" />
+        <label for="g-masc">Masculino</label>
+        <input type="radio" id="g-fem" name="genero" value="f" />
+        <label for="g-fem">Femenino</label>
+        <input type="radio" id="g-nonbi" name="genero" value="x" />
+        <label for="g-nonbi">Nonbi/otro</label>
+
+        <p>
+          <label for="usr-opt">Género musical:</label>
+          <select id="usr-opt" name="gen-musical">
+            <option value="Folklore">Folklore</option>
+            <option value="Rock">Rock</option>
+            <option value="Pop" selected>Pop</option>
+          </select>
+        </p>
+
+        <p>Indicá lo/los correctos</p>
+        <input type="checkbox" id="pref-solista" name="interes" value="solista" />
+        <label for="pref-solista">Proyecto solista</label> <br />
+        <input type="checkbox" id="pref-banda" name="interes" value="banda" />
+        <label for="pref-banda">Tengo una banda</label>
+
+        <p>
+          <label for="usr-msg">Contanos sobre tu proyecto</label> <br />
+          <textarea
+            id="usr-msg"
+            name="mensaje"
+            rows="6"
+            cols="30"
+            placeholder="Déjanos tu mensaje..."
+          ></textarea>
+        </p>
+
+        <button id="enviar" type="submit">Enviar</button>
+        <button id="limpiar" type="reset">Limpiar</button>
+    </form>
+</section>
+
+</body>
+
+</main>
+<footer></footer>
+</html>

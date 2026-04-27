@@ -1,0 +1,66 @@
+/* En CSS se comenta con ctr+k ctr+c Color de texto */
+
+*{font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+*{
+    color:#0f0e0d;
+}
+
+
+/* Estilos de etiqueta */
+
+H1{
+    color: #2d2c2b;
+    font-weight: 50;
+}
+
+a {
+    color: #2d2c2b;
+    text-decoration: none; 
+}
+
+li {
+    list-style:none;
+
+}
+
+h2{
+    color: #2d2c2b;
+    font-weight: 50;
+}
+
+body
+{
+    background:#ede8de ;
+    color:whitesmoke
+}
+
+main p {
+  font-family: 'Courier New', Courier, monospace;
+}
+
+body header h1 span {
+  color: #c8392b;
+  font-weight: 200;
+}
+
+main h1 span {
+  color: #c8392b;
+  font-weight: 200;
+}
+
+main h2 span {
+  color: #c8392b;
+  font-weight: 200;
+}
+
+.imagen {width: 700px;height: 400;}
+
+#enviar {background-color: #c8392b;
+color: whitesmoke;
+}
+
+#limpiar {background-color:#2d2c2b  ;
+color: whitesmoke; 
+}
